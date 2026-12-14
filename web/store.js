@@ -1,5 +1,5 @@
 // Product names, sizes, prices and artwork supplied by Ghambola Beauty.
-// Stock, shipping, contact links and checkout activation need owner confirmation.
+// Catalog display only; checkout is disabled. Confirmation and social contacts await owner input.
 window.STORE_CONFIG = {
   apiBase: '',
   demo: true,
