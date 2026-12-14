@@ -17,5 +17,5 @@ $('search').oninput=renderProducts;$('sort').onchange=renderProducts;
 $('support-open').onclick=()=>$('support-dialog').showModal();
 $('support-dialog').addEventListener('click',e=>{if(e.target===$('support-dialog')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()}});
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>$(b.dataset.close).close());$('product-dialog').addEventListener('close',()=>$('product-detail').replaceChildren());
-async function init(){if(config.apiBase){try{const res=await fetch(config.apiBase+'/api/catalog');if(res.ok)config={...config,...await res.json()}}catch{}}showLinks('support',config.support,'سيُضاف رقم التواصل قريبًا');showLinks('confirmation',config.confirmation,'سيُضاف رقم التأكيدات قريبًا');showLinks('socials',config.socials,'سيتم إضافة صفحات البراند');renderHero();renderFilters();renderProducts()}
+async function init(){if(config.apiBase){try{const res=await fetch(config.apiBase+'/api/catalog');if(res.ok)config={...config,...await res.json()}}catch{}}showLinks('support',config.support,'سيُضاف رقم التواصل قريبًا');showLinks('socials',config.socials,'سيتم إضافة صفحات البراند');renderHero();renderFilters();renderProducts()}
 init();

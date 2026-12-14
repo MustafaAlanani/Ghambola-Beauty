@@ -8,3 +8,6 @@
 
 /* Catalog-only storefront */
 .mobile-contact{display:none}.product-actions .details{width:100%;text-align:center;padding:11px 8px;background:#fff;color:var(--red);border:1px solid var(--red);font-weight:700;font-size:13px;transition:background .15s,color .15s}.product-actions .details:hover{background:var(--red);color:#fff;border-color:var(--red)}.product-actions .details:focus-visible,.mobile-contact:focus-visible{outline:2px solid var(--red);outline-offset:3px}@media(max-width:650px){.mobile-contact{display:inline-flex;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:5px;color:var(--red);font-size:12px;font-weight:700;white-space:nowrap;text-decoration:none}.product-actions .details{padding:10px 4px;font-size:11px}}
+
+/* Two contact channels */
+@media(min-width:651px){.contact-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
