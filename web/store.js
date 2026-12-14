@@ -50,7 +50,10 @@ window.STORE_CONFIG = {
   }
 ],
   confirmation: [],
-  socials: [],
+  socials: [
+    {label:'فيسبوك',platform:'facebook',url:'https://www.facebook.com/share/1E5oLbGSiZ/?mibextid=wwXIfr'},
+    {label:'تيك توك',platform:'tiktok',url:'https://www.tiktok.com/@ghambooolaaa?_r=1&_t=ZS-9CELek1LdHm'}
+  ],
   acceptingOrders: false,
   paymentMethods: [],
   shippingRates: {},

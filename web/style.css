@@ -14,3 +14,6 @@
 
 /* Product-specific usage warning */
 .product-warning{margin:0 0 12px;padding:7px 9px;border-right:2px solid #9e2339;background:#fff5f4;border-radius:4px;color:#85273a;font-size:12px;font-weight:600;line-height:1.7}.detail-info .product-warning{font-size:13px;margin:0 0 12px}@media(max-width:650px){.product-card .product-warning{font-size:11px;padding:6px 7px;line-height:1.65}}
+
+/* Social media brand icon links */
+.contact-strip .social-card{justify-content:space-between;gap:14px}.contact-strip .social-card h3{flex-shrink:0}.social-links{display:flex;align-items:center;gap:10px;direction:rtl}.contact-strip .social-links .social-link{width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;margin:0;color:#fff;text-decoration:none;transition:transform .15s,filter .15s;flex-shrink:0;background:#795841}.contact-strip .social-links .social-facebook{background:#1877f2}.contact-strip .social-links .social-tiktok{background:#111}.social-link svg{width:23px;height:23px;display:block}.social-tiktok svg{width:21px;height:21px}.social-link:hover{transform:translateY(-2px);filter:brightness(.92)}.social-link:focus-visible{outline:2px solid var(--red);outline-offset:3px}@media(max-width:650px){.contact-strip .social-card{padding:12px 15px}.contact-strip .social-links .social-link{width:38px;height:38px}}
