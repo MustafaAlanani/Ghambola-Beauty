@@ -1,6 +1,7 @@
-// Demo values only. When connected, the public API supplies the actual catalog and settings.
+// Product names, sizes, prices and artwork supplied by Ghambola Beauty.
+// Stock, shipping, contact links and checkout activation need owner confirmation.
 window.STORE_CONFIG = {
-  apiBase: '', // Set to the Render HTTPS API hostname after verification.
+  apiBase: '',
   demo: true,
   support: [],
   confirmation: [],
@@ -9,15 +10,16 @@ window.STORE_CONFIG = {
   paymentMethods: [],
   shippingRates: {},
   products: [
-    {id:'sample-01',name:'منتج عناية تجريبي 01',category:'العناية بالبشرة',price:190,stock:20,shape:'bottle',tone:'#fbedf1'},
-    {id:'sample-02',name:'منتج عناية تجريبي 02',category:'العناية بالشعر',price:240,stock:20,shape:'tube',tone:'#f9edf5'},
-    {id:'sample-03',name:'منتج عناية تجريبي 03',category:'العناية بالجسم',price:165,stock:20,shape:'jar',tone:'#f8ece6'},
-    {id:'sample-04',name:'منتج عناية تجريبي 04',category:'العناية بالبشرة',price:280,stock:20,shape:'bottle',tone:'#f7eff7'},
-    {id:'sample-05',name:'منتج عناية تجريبي 05',category:'العناية بالشعر',price:220,stock:20,shape:'tube',tone:'#fcf0e9'},
-    {id:'sample-06',name:'منتج عناية تجريبي 06',category:'العناية بالجسم',price:150,stock:20,shape:'jar',tone:'#f6e9f0'},
-    {id:'sample-07',name:'منتج عناية تجريبي 07',category:'العناية بالبشرة',price:210,stock:20,shape:'tube',tone:'#fbe8ee'},
-    {id:'sample-08',name:'منتج عناية تجريبي 08',category:'العناية بالشعر',price:260,stock:20,shape:'bottle',tone:'#fcf1f2'},
-    {id:'sample-09',name:'منتج عناية تجريبي 09',category:'العناية بالجسم',price:180,stock:20,shape:'jar',tone:'#f5e7e6'},
-    {id:'sample-10',name:'منتج عناية تجريبي 10',category:'العناية بالبشرة',price:300,stock:20,shape:'bottle',tone:'#f6edf3'}
+    {id:'scalp-spray',name:'البخاخ',category:'العناية بالشعر',english:'Anti-Hair Loss Spray',summary:'بخاخ مخصص للعناية بالشعر وفروة الرأس.',usage:'حسب بطاقة المنتج: يُستخدم على فروة الرأس من مرتين إلى 3 مرات يوميًا.',image:'assets/products/scalp-spray.webp',crop:[0.035,0.183,0.445,0.79,1235,1274],accent:'#164b9b',variants:[{id:'scalp-spray-120',size:'120 مل',price:380,stock:null}]},
+    {id:'mascara',name:'الماسكرا',category:'المكياج',english:'Ghambola Mascara',summary:'ماسكرا لإبراز الرموش وإضفاء مظهر أكثر كثافة وطولًا.',usage:'توضع على الرموش من الجذور حتى الأطراف.',image:'assets/products/mascara.webp',crop:[0.0,0.313,0.575,0.60,1254,1254],accent:'#a6482a',variants:[{id:'mascara-standard',size:'',price:280,stock:null}]},
+    {id:'shampoo',name:'شامبو',category:'العناية بالشعر',english:'Strengthening & Nourishing Shampoo',summary:'شامبو لتنظيف الشعر والعناية بنعومته ولمعانه، لجميع أنواع الشعر.',usage:'',image:'assets/products/shampoo.webp',crop:[0.025,0.235,0.53,0.72,1254,1254],accent:'#306c29',variants:[{id:'shampoo-125',size:'125 مل',price:120,stock:null},{id:'shampoo-200',size:'200 مل',price:205,stock:null}]},
+    {id:'rose-sand',name:'الشمعة المنورة',category:'العناية بالشعر',english:'Rose & Sand Indulation',summary:'تركيبة للعناية بالشعر من زيت السعد وزيت الورد والترمس المر، وفقًا لبطاقة المنتج.',usage:'بعد غسل الشعر، توضع كمية مناسبة على فروة الرأس وتدلك بلطف، حسب بطاقة المنتج.',image:'assets/products/rose-sand.webp',crop:[0.035,0.018,0.475,0.84,1254,1254],accent:'#8d2278',variants:[{id:'rose-sand-100',size:'100 مل',price:290,stock:null}]},
+    {id:'rapunzel-oil',name:'زيت روبانزل',category:'العناية بالشعر',english:'30 Oil • Rich in Argan Oil',summary:'زيت للعناية بالشعر والأطراف ومنحه مظهرًا ناعمًا ولامعًا.',usage:'توضع كمية مناسبة من الزيت على الشعر.',image:'assets/products/rapunzel-oil.webp',crop:[0.04,0.203,0.477,0.78,1254,1254],accent:'#b9222e',variants:[{id:'rapunzel-oil-125',size:'125 مل',price:240,stock:null}]},
+    {id:'conditioner',name:'بلسم',category:'العناية بالشعر',english:'Balsam Conditioner',summary:'بلسم لترطيب الشعر وتسهيل فك التشابك، وإضفاء نعومة ولمعان.',usage:'بعد الشامبو، توضع كمية مناسبة على الشعر وتترك لبضع دقائق ثم تشطف جيدًا.',image:'assets/products/conditioner.webp',crop:[0.07,0.205,0.468,0.76,1254,1254],accent:'#56852c',variants:[{id:'conditioner-125',size:'125 مل',price:120,stock:null}]},
+    {id:'rose-water',name:'ماء ورد',category:'العناية بالبشرة',categories:['العناية بالبشرة','العناية بالشعر'],english:'Rose Water • Natural Freshness',summary:'ماء ورد منعش للعناية بالبشرة والشعر.',usage:'',image:'assets/products/rose-water.webp',crop:[0.035,0.16,0.47,0.83,1024,1536],accent:'#d75c82',variants:[{id:'rose-water-200',size:'200 مل',price:115,stock:null}]},
+    {id:'hair-mask',name:'حمام كريم',category:'العناية بالشعر',english:'Beauty Hair Mask',summary:'حمام كريم للعناية بالشعر الجاف والتالف ومنحه نعومة ولمعانًا.',usage:'يوضع على الشعر بعد غسله، ويترك لمدة مناسبة ثم يشطف جيدًا، وفقًا لإرشادات المنتج.',image:'assets/products/hair-mask.webp',crop:[0.035,0.30,0.52,0.545,1254,1254],accent:'#e35c22',variants:[{id:'hair-mask-200',size:'200 مل',price:185,stock:null},{id:'hair-mask-350',size:'350 مل',price:290,stock:null}]},
+    {id:'styling-cream',name:'كريم تصفيف',category:'العناية بالشعر',english:'Hair Cream',summary:'كريم لتسهيل تصفيف الشعر وتقليل الهيشان وإضفاء نعومة ولمعان.',usage:'',image:'assets/products/styling-cream.webp',crop:[0.06,0.194,0.53,0.66,1254,1254],accent:'#d11a6a',variants:[{id:'styling-cream-125',size:'125 مل',price:175,stock:null},{id:'styling-cream-250',size:'250 مل',price:280,stock:null}]},
+    {id:'anti-dandruff',name:'شامبو للقشرة',category:'العناية بالشعر',english:'Anti Dandruff Shampoo',summary:'شامبو مخصص لتنظيف فروة الرأس والعناية بالشعر المعرض للقشرة.',usage:'يستخدم على الشعر المبلل مع التدليك بلطف، ثم يشطف جيدًا.',image:'assets/products/anti-dandruff.webp',crop:[0.045,0.214,0.49,0.76,1254,1254],accent:'#52872c',variants:[{id:'anti-dandruff-200',size:'200 مل',price:290,stock:null}]},
+    {id:'hair-serum',name:'سيرم',category:'العناية بالشعر',english:'Hair Serum • Color & UV Protection',summary:'سيرم خفيف للعناية بالشعر الجاف والتالف، لإضفاء نعومة ولمعان.',usage:'توضع كمية مناسبة على الشعر الجاف أو المبلل، حسب بطاقة المنتج.',image:'assets/products/hair-serum.webp',crop:[0.06,0.194,0.44,0.79,1254,1254],accent:'#b62538',variants:[{id:'hair-serum-120',size:'120 مل',price:290,stock:null}]}
   ]
 };
