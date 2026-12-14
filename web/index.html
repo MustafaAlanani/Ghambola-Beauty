@@ -17,7 +17,7 @@
 <div class="hero-shots" id="hero-shots"></div>
 </div></div></section>
 <section id="contact" class="contact-strip wrap" aria-label="تواصل معنا">
-<article class="support-card"><div class="contact-title"><span class="contact-icon" aria-hidden="true">☎</span><div><h3>خدمة العملاء</h3><p>اختاري أي رقم للاتصال مباشرة</p></div></div><div id="support" class="support-numbers" aria-label="أرقام خدمة العملاء"></div></article>
+<article class="support-card"><button type="button" id="support-open" class="support-trigger" aria-haspopup="dialog" aria-controls="support-dialog"><span class="contact-icon" aria-hidden="true">☎</span><span class="support-trigger-text"><strong>خدمة العملاء</strong><small>عرض أرقام التواصل</small></span><span class="support-arrow" aria-hidden="true">←</span></button></article>
 <article class="confirmation-card"><span class="contact-icon" aria-hidden="true">✓</span><div><h3>تأكيد الطلبات</h3><p id="confirmation">سيُضاف رقم التأكيدات قريبًا</p></div></article>
 <article class="social-card"><span class="contact-icon" aria-hidden="true">↗</span><div><h3>تابعينا</h3><p id="socials">سيتم إضافة صفحات البراند</p></div></article>
 </section>
@@ -26,6 +26,7 @@
 <div class="preview-notice" id="demo-banner">المنتجات والأسعار من كتالوج البراند. استقبال الطلبات قريبًا؛ الحقيبة متاحة للتجربة فقط.</div><div id="products" class="products"></div></section>
 </main>
 <footer><div class="wrap foot"><div><a class="brand" href="#home"><span class="brand-logo"><img src="assets/brand-logo.jpeg" alt="شعار Ghambola Beauty"></span><span class="brand-name" aria-hidden="true"><strong>GHAMBOLA</strong><small>BEAUTY</small></span></a></div><p>الشحن داخل مصر</p><a href="#contact">تواصل معنا</a><a href="#catalog">المنتجات</a><span>© Ghambola Beauty</span></div></footer>
+<dialog id="support-dialog" class="dialog support-dialog" aria-labelledby="support-title"><div class="dialog-header"><h2 id="support-title">أرقام خدمة العملاء</h2><button type="button" data-close="support-dialog" class="icon-btn" aria-label="إغلاق">×</button></div><div class="support-dialog-content"><p>اختاري أي رقم للاتصال مباشرة.</p><div id="support" class="support-numbers" aria-label="أرقام خدمة العملاء"></div></div></dialog>
 <dialog id="product-dialog" class="dialog product-dialog"><div class="dialog-header"><h2>تفاصيل المنتج</h2><button data-close="product-dialog" class="icon-btn" aria-label="إغلاق">×</button></div><div id="product-detail"></div></dialog>
 <dialog id="cart-dialog" class="dialog drawer"><div class="dialog-header"><h2>حقيبة التسوق</h2><button data-close="cart-dialog" class="icon-btn" aria-label="إغلاق">×</button></div><div id="cart-items"></div><div class="cart-footer"><div class="total-row"><b>المجموع الفرعي</b><strong id="cart-total"></strong></div><small>تكلفة الشحن تُحدد عند تفعيل الطلبات.</small><button id="checkout-open" class="cta full">متابعة الطلب</button></div></dialog>
 <dialog id="checkout-dialog" class="dialog"><div class="dialog-header"><h2>إتمام الطلب</h2><button data-close="checkout-dialog" class="icon-btn" aria-label="إغلاق">×</button></div>
