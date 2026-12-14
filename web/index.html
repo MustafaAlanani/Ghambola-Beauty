@@ -2,12 +2,12 @@
 <html dir="rtl" lang="ar">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#9e2339"><meta name="description" content="تصفحي منتجات Ghambola Beauty للعناية بالشعر والبشرة والمكياج، وتعرفي على الأحجام والأسعار وطريقة الاستخدام.">
+<meta name="theme-color" content="#9e2339"><link rel="icon" href="assets/brand-logo.jpeg" type="image/jpeg"><meta name="description" content="تصفحي منتجات Ghambola Beauty للعناية بالشعر والبشرة والمكياج، وتعرفي على الأحجام والأسعار وطريقة الاستخدام.">
 <title>Ghambola Beauty | متجر الجمال والعناية</title><link rel="stylesheet" href="style.css">
 </head>
 <body><div class="announcement">الشحن داخل مصر <span aria-hidden="true">·</span> Ghambola Beauty</div>
 <header class="header"><div class="wrap head-inner">
-<a href="#home" class="brand" aria-label="Ghambola Beauty"><span class="brand-logo"><img src="assets/products/rapunzel-oil.webp" alt="Ghambola Beauty"></span></a>
+<a href="#home" class="brand" aria-label="Ghambola Beauty"><span class="brand-logo"><img src="assets/brand-logo.jpeg" alt="شعار Ghambola Beauty"></span><span class="brand-name" aria-hidden="true"><strong>GHAMBOLA</strong><small>BEAUTY</small></span></a>
 <nav aria-label="القائمة"><a href="#home" class="active">الرئيسية</a><a href="#catalog">المنتجات</a><a href="#contact">تواصل معنا</a></nav>
 <div class="header-actions"><a class="search-link" href="#catalog" aria-label="البحث عن المنتجات">⌕</a><button id="cart-open" class="cart-trigger"><span class="bag-icon" aria-hidden="true"></span><span class="cart-label">حقيبة التسوق</span><span id="cart-count" class="count">0</span></button></div>
 </div></header>
@@ -17,15 +17,15 @@
 <div class="hero-shots" id="hero-shots"></div>
 </div></div></section>
 <section id="contact" class="contact-strip wrap" aria-label="تواصل معنا">
-<article><span class="contact-icon" aria-hidden="true">☎</span><div><h3>خدمة العملاء</h3><p id="support">سيُضاف رقم التواصل قريبًا</p></div></article>
-<article><span class="contact-icon" aria-hidden="true">✓</span><div><h3>تأكيد الطلبات</h3><p id="confirmation">سيُضاف رقم التأكيدات قريبًا</p></div></article>
-<article><span class="contact-icon" aria-hidden="true">↗</span><div><h3>تابعينا</h3><p id="socials">سيتم إضافة صفحات البراند</p></div></article>
+<article class="support-card"><div class="contact-title"><span class="contact-icon" aria-hidden="true">☎</span><div><h3>خدمة العملاء</h3><p>اختاري أي رقم للاتصال مباشرة</p></div></div><div id="support" class="support-numbers" aria-label="أرقام خدمة العملاء"></div></article>
+<article class="confirmation-card"><span class="contact-icon" aria-hidden="true">✓</span><div><h3>تأكيد الطلبات</h3><p id="confirmation">سيُضاف رقم التأكيدات قريبًا</p></div></article>
+<article class="social-card"><span class="contact-icon" aria-hidden="true">↗</span><div><h3>تابعينا</h3><p id="socials">سيتم إضافة صفحات البراند</p></div></article>
 </section>
 <section id="catalog" class="catalog wrap"><div class="section-head"><div><h2>مجموعة منتجاتنا</h2><p id="result-count"></p></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="ابحثي باسم المنتج..." aria-label="البحث عن المنتجات"></label></div>
 <div class="filter-bar"><div id="filters" class="filters" aria-label="الأقسام"></div><select id="sort" aria-label="ترتيب المنتجات"><option value="">الترتيب الافتراضي</option><option value="low">السعر: الأقل أولًا</option><option value="high">السعر: الأعلى أولًا</option><option value="name">اسم المنتج</option></select></div>
 <div class="preview-notice" id="demo-banner">المنتجات والأسعار من كتالوج البراند. استقبال الطلبات قريبًا؛ الحقيبة متاحة للتجربة فقط.</div><div id="products" class="products"></div></section>
 </main>
-<footer><div class="wrap foot"><div><a class="brand" href="#home"><span class="brand-logo"><img src="assets/products/rapunzel-oil.webp" alt="Ghambola Beauty"></span></a></div><p>الشحن داخل مصر</p><a href="#contact">تواصل معنا</a><a href="#catalog">المنتجات</a><span>© Ghambola Beauty</span></div></footer>
+<footer><div class="wrap foot"><div><a class="brand" href="#home"><span class="brand-logo"><img src="assets/brand-logo.jpeg" alt="شعار Ghambola Beauty"></span><span class="brand-name" aria-hidden="true"><strong>GHAMBOLA</strong><small>BEAUTY</small></span></a></div><p>الشحن داخل مصر</p><a href="#contact">تواصل معنا</a><a href="#catalog">المنتجات</a><span>© Ghambola Beauty</span></div></footer>
 <dialog id="product-dialog" class="dialog product-dialog"><div class="dialog-header"><h2>تفاصيل المنتج</h2><button data-close="product-dialog" class="icon-btn" aria-label="إغلاق">×</button></div><div id="product-detail"></div></dialog>
 <dialog id="cart-dialog" class="dialog drawer"><div class="dialog-header"><h2>حقيبة التسوق</h2><button data-close="cart-dialog" class="icon-btn" aria-label="إغلاق">×</button></div><div id="cart-items"></div><div class="cart-footer"><div class="total-row"><b>المجموع الفرعي</b><strong id="cart-total"></strong></div><small>تكلفة الشحن تُحدد عند تفعيل الطلبات.</small><button id="checkout-open" class="cta full">متابعة الطلب</button></div></dialog>
 <dialog id="checkout-dialog" class="dialog"><div class="dialog-header"><h2>إتمام الطلب</h2><button data-close="checkout-dialog" class="icon-btn" aria-label="إغلاق">×</button></div>
